@@ -36,6 +36,7 @@ Bayesian spatial split-population survival models for clustered event processes.
 
 [![BayesSPsurv version on CRAN](https://www.r-pkg.org/badges/version/BayesSPsurv)](https://cran.r-project.org/package=BayesSPsurv)
 [![Total BayesSPsurv downloads from CRAN](https://cranlogs.r-pkg.org/badges/grand-total/BayesSPsurv?color=0F766E)](https://cranlogs.r-pkg.org/badges/grand-total/BayesSPsurv)
+[![BayesSPsurv article in The R Journal](https://img.shields.io/badge/The_R_Journal-2021-0F766E)](https://doi.org/10.32614/RJ-2021-068)
 
 #### [BayesMFSurv](https://github.com/Nicolas-Schmidt/BayesMFSurv)
 
