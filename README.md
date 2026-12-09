@@ -21,6 +21,15 @@ I also develop open-source statistical software for survival analysis, discrete 
 
 ### R
 
+#### [stanSPsurv](https://github.com/Sergio-Bejar/stanSPsurv)
+
+Bayesian split-population survival models using Stan, with pooled, group-frailty, and spatial specifications.
+
+Added to [CRAN](https://cran.r-project.org/package=stanSPsurv) on November 28, 2026.
+
+[![stanSPsurv version on CRAN](https://www.r-pkg.org/badges/version/stanSPsurv)](https://cran.r-project.org/package=stanSPsurv)
+[![Total stanSPsurv downloads from CRAN](https://cranlogs.r-pkg.org/badges/grand-total/stanSPsurv?color=0F766E)](https://cranlogs.r-pkg.org/badges/grand-total/stanSPsurv)
+
 #### [BayesSPsurv](https://github.com/Sergio-Bejar/BayesSPsurv)
 
 Bayesian spatial split-population survival models for clustered event processes.
